@@ -1,0 +1,5 @@
+GRIDSPOT MOBILE
+
+Pubblica i file contenuti nello ZIP su un hosting statico HTTPS (ad esempio GitHub Pages). Non serve un server di calcolo. Apri l’indirizzo pubblicato in Safari, Condividi > Aggiungi alla schermata Home > Apri come app web. Su Android usa il menu del browser.
+
+Solo paper trading: capitale virtuale di 100 EUR. Internet necessario. Nessuna attività in background garantita; il monitoraggio si ferma quando la pagina viene nascosta. Le API pubbliche possono essere bloccate dalla rete o dal browser. Nessuna chiave o conto collegato.
